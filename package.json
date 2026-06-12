@@ -1,0 +1,17 @@
+{
+  "name": "sitaf-chaincode",
+  "version": "1.0.0",
+  "description": "Smart Contract for SITAF medical traceability",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "fabric-chaincode-node start"
+  },
+  "dependencies": {
+    "fabric-contract-api": "^2.4.1",
+    "fabric-shim": "^2.4.1"
+  },
+  "devDependencies": {
+    "typescript": "^4.5.4"
+  }
+}
